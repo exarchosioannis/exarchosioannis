@@ -4,24 +4,27 @@
 
 I'm a Computer Science graduate from Greece, interested in robotics, computer vision and space software.
 
-Previously, I worked on lunar simulation and robot perception through the **European Space Agency**’s [ESA Spaceship Poland programme](https://www.linkedin.com/company/esa-spaceship-poland/home/).
-
-- 🪖 Currently completing my military service in Greece.
+- 🪖 Currently completing my military service.
 - 🌱 Exploring robot learning and simulation.
-- 🌍 Based in Greece.
+- 📍 Greece.
 
-[Website ↗](https://exarchosioannis.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/giannis-exarchos/) · [Email ↗](mailto:exarchosjohn9@gmail.com)
+[Website ↗](https://exarchosioannis.github.io/) · [CV ↗](https://exarchosioannis.github.io/cv_eng.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/giannis-exarchos/) · [Email ↗](mailto:exarchosjohn9@gmail.com)
 
 ### Projects
 
-**🌑 [LunarSim-PG](https://github.com/exarchosioannis/LunarSim-PG)**
+**[LunarSim-PG ↗](https://github.com/exarchosioannis/LunarSim-PG)**  
+A framework for high-fidelity lunar terrain generation and rover simulation, supporting robot perception, navigation and synthetic dataset generation.
 
-A lunar simulation environment for robot perception, navigation and synthetic dataset generation, built with Unreal Engine 5 and ROS 2.
+### Research
 
-[<img src="./perception.gif" width="620" alt="LunarSim-PG camera, depth and segmentation outputs">](https://github.com/exarchosioannis/LunarSim-PG)
-
-[Our research](https://exarchosioannis.github.io/#research) was presented at **iSpaRo 2026** in Cologne, Germany.
+**Scientifically Grounded Lunar Terrain Generation for High-Fidelity Rover Perception and Navigation Simulation**  
+iSpaRo 2026 · Cologne, Germany · [More ↗](https://exarchosioannis.github.io/#research)
 
 ### Languages & Tools
 
-![C++, Python, C, C#, .NET, ROS, Unreal Engine, Linux, Docker, Git, Bash and VS Code](https://skillicons.dev/icons?i=cpp,python,c,cs,dotnet,ros,unreal,linux,docker,git,bash,vscode&theme=dark)
+<p>
+  <img height="38" src="https://skillicons.dev/icons?i=cpp,python,c,cs,ros,unreal,dotnet&amp;theme=dark" alt="C++, Python, C, C#, ROS 2, Unreal Engine 5, .NET">
+  <img height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/blazor/blazor-original.svg" alt="Blazor" title="Blazor">
+  <img height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server">
+  <img height="38" src="https://skillicons.dev/icons?i=linux,docker,git,bash,vscode&amp;theme=dark" alt="Linux, Docker, Git, Bash, VS Code">
+</p>
