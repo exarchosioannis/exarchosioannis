@@ -1,34 +1,27 @@
-[![Ioannis Exarchos · Computer Science · Robotics · Space](./orbit.svg)](https://exarchosioannis.github.io/)
+## Hey, I'm Giannis 👋
 
-## Hey, I’m Giannis!
+<img align="right" width="150" src="./rover.svg" alt="A little rover exploring the Moon">
 
-I’m a Computer Science graduate from Greece. I like building simulations and writing software for robots. Lately, I’ve been curious about how much of what a robot learns in simulation carries over to the real world.
+I'm a Computer Science graduate from Greece, interested in robotics, computer vision and space software.
 
-I spent six months at Poznań University of Technology as a Space Robotics Research Intern through the **European Space Agency**’s [ESA Spaceship Poland](https://www.linkedin.com/company/esa-spaceship-poland/home/) programme. I’m currently doing my military service in Greece and working on personal projects when I get the chance.
+Previously, I worked on lunar simulation and robot perception through the **European Space Agency**’s [ESA Spaceship Poland programme](https://www.linkedin.com/company/esa-spaceship-poland/home/).
 
-## [LunarSim-PG ↗](https://github.com/exarchosioannis/LunarSim-PG)
+- 🪖 Currently completing my military service in Greece.
+- 🌱 Exploring robot learning and simulation.
+- 🌍 Based in Greece.
 
-What happens to a rover’s view of the Moon when the Sun is low enough for a small rock to cast a shadow across its path?
+[Website ↗](https://exarchosioannis.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/giannis-exarchos/) · [Email ↗](mailto:exarchosjohn9@gmail.com)
 
-With LunarSim-PG, we can drive the same route under different lighting and compare what the rover sees. I connected Unreal Engine 5 to ROS 2 and built the pipeline that matches each camera frame to depth, segmentation masks and the rover’s position at that instant.
+### Projects
 
-[![LunarSim-PG generating synchronised camera images, depth and segmentation masks as the rover moves](./perception.gif)](https://github.com/exarchosioannis/LunarSim-PG)
+**🌑 [LunarSim-PG](https://github.com/exarchosioannis/LunarSim-PG)**
 
-[Explore the code](https://github.com/exarchosioannis/LunarSim-PG) · [Watch the terrain demo](https://exarchosioannis.github.io/#projects)
+A lunar simulation environment for robot perception, navigation and synthetic dataset generation, built with Unreal Engine 5 and ROS 2.
 
-### Research
+[<img src="./perception.gif" width="620" alt="LunarSim-PG camera, depth and segmentation outputs">](https://github.com/exarchosioannis/LunarSim-PG)
 
-[**Scientifically Grounded Lunar Terrain Generation for High-Fidelity Rover Perception and Navigation Simulation**](https://exarchosioannis.github.io/#research)  
-Presented by Marek Kraft at iSpaRo 2026 in Cologne, Germany.
+[Our research](https://exarchosioannis.github.io/#research) was presented at **iSpaRo 2026** in Cologne, Germany.
 
-### Tools I use
+### Languages & Tools
 
-| | |
-| :--- | :--- |
-| **Languages** | C++ · Python · C# · C · SQL |
-| **Robotics & simulation** | ROS 2 · Unreal Engine 5 · UnrealGT |
-| **Development** | Git · Linux · Docker · .NET · Blazor · SQL Server |
-
----
-
-[Portfolio](https://exarchosioannis.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/giannis-exarchos/) &nbsp; · &nbsp; [Email](mailto:exarchosjohn9@gmail.com)
+![C++, Python, C, C#, .NET, ROS, Unreal Engine, Linux, Docker, Git, Bash and VS Code](https://skillicons.dev/icons?i=cpp,python,c,cs,dotnet,ros,unreal,linux,docker,git,bash,vscode&theme=dark)
