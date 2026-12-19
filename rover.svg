@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="254" viewBox="0 0 180 152" role="img" aria-label="A small rover crossing the Moon">
+<style>
+@keyframes roll{to{transform:rotate(360deg)}}
+@keyframes travel{to{transform:translateX(-180px)}}
+@keyframes rock{to{transform:translateY(-1.6px) rotate(1.5deg)}}
+@keyframes glow{to{opacity:.18}}
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:roll 3s linear infinite}
+.dust{animation:travel 7.16s linear infinite}
+.body{transform-origin:90px 99px;animation:rock 1.4s ease-in-out infinite alternate}
+.star{animation:glow 2s ease-in-out infinite alternate}}
+</style>
+<defs>
+<clipPath id="window"><circle cx="90" cy="76" r="73"/></clipPath>
+<g id="wheel" stroke="#e8ecf1" stroke-width="1.6"><circle r="12" fill="#121720"/><g class="spin"><circle r="9" stroke-dasharray="2 2.71"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5"/></g><circle r="3.3" fill="#515864"/></g>
+<g id="rocks" fill="#626b79"><ellipse cx="22" cy="119" rx="8" ry="2"/><ellipse cx="125" cy="132" rx="14" ry="3"/><path d="m51 129 4-5 6 1 4 4zM149 119l3-4 5 1 2 3z"/><circle cx="86" cy="136" r="2"/><circle cx="114" cy="121" r="1.5"/></g>
+</defs>
+<g clip-path="url(#window)">
+<rect width="180" height="152" fill="#0c1017"/>
+<g fill="#f3f5fc"><circle cx="55" cy="32" r="1"/><circle cx="84" cy="19" r="1"/><circle cx="129" cy="51" r="1"/><circle cx="36" cy="65" r="1"/><path class="star" d="M74 39l1.5 5L80 46l-4.5 1-1.5 6-1.5-6-5-1 5-2zM142 62l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/><path d="M115 20a12 12 0 1 0 11 19 14 14 0 0 1-11-19"/></g>
+<path fill="#414955" d="M0 89l36-14 25 12 26 6 53-18 40 14v65H0z"/>
+<path fill="#878e9b" d="M0 93l35-8 39 15 74-16 32 10v60H0z"/>
+<path fill="#bbc1cb" d="M0 104Q65 99 180 106v48H0z"/>
+<g class="dust"><use href="#rocks"/><use href="#rocks" x="180"/></g>
+<ellipse cx="90" cy="113" rx="53" ry="3" fill="#343a43"/>
+<g class="body" stroke="#11161e" stroke-width="2" stroke-linejoin="round" fill="#f5f6fa">
+<path d="M59 101l15-19 15 19 16-19 16 19" fill="none" stroke-width="6"/>
+<path d="M107 74V49h6v25zM74 71L59 49" stroke="#abb4c1"/>
+<path d="M57 69h65l-6 16H64z"/><path d="M67 63h29v7H67z" fill="#9198a3"/>
+<rect x="98" y="41" width="30" height="16" rx="5"/>
+<circle cx="107" cy="49" r="4" fill="#262b31"/><circle cx="120" cy="49" r="4" fill="#262b31"/><circle cx="59" cy="49" r="3"/>
+<path d="M71 75h19m-19 5h12m23-3h5"/></g>
+<use href="#wheel" x="59" y="101"/><use href="#wheel" x="90" y="101"/><use href="#wheel" x="121" y="101"/></g></svg>
